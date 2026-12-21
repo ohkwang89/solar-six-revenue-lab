@@ -35,3 +35,5 @@ th.spot-column,#comparison td:nth-child(3){background:#f1f4f8;color:#344458}th.p
 .comparison-swatch.best{background:#dbe1e9}
 
 .comparison-swatch.selected{background:#a9ccff}
+
+.rec-forecast{background:#f6f8fb;padding:14px;border-radius:14px;margin:18px 0}.rec-forecast summary{font-size:14px}.rec-bulk{display:flex;align-items:flex-end;gap:8px;margin:14px 0}.rec-bulk label{margin:0;flex:1;font-size:12px}.rec-bulk button{white-space:nowrap;font-size:12px;padding:12px 10px;background:#e4efff;color:#246ac6}.rec-base{display:flex;justify-content:space-between;font-size:13px;color:#5b6b80;padding:10px 0;border-bottom:1px solid #dfe7f0}.rec-year-row{display:grid;grid-template-columns:48px 68px 1fr;align-items:center;gap:6px;padding:7px 0}.rec-year-row label{font-size:13px;margin:0}.percent-input{position:relative}.percent-input input{font-size:13px;padding:8px 17px 8px 6px;margin:0;appearance:textfield}.percent-input input::-webkit-inner-spin-button{appearance:none}.percent-input span{position:absolute;right:6px;top:10px;font-size:11px;color:#8b95a1}.rec-year-row output{font-size:12px;color:#2869be;text-align:right;white-space:nowrap}
