@@ -48,3 +48,5 @@ th.spot-column,#comparison td:nth-child(3){background:#f1f4f8;color:#344458}th.p
 @media(max-width:600px){.annual-grid{grid-template-columns:1fr}.annual-card{padding:20px}.annual-card-head{margin-bottom:14px}.annual-amount{font-size:30px}.annual-benchmarks{justify-content:space-between;gap:10px}.annual-benchmarks dd{font-size:15px}.scenario-table{min-width:900px}.board-panel .year-toolbar{display:block}.board-panel .year-toolbar label{display:flex;gap:12px;align-items:center}.board-panel .year-toolbar select{width:130px}}
 
 .annual-delta{min-height:48px}.annual-delta-note{display:block;font-size:11px;color:#8b95a1;margin-top:3px}
+
+.card-comparison-note{font-size:13px;margin:-4px 0 18px;line-height:1.7;color:#6b7684}.card-comparisons{margin-top:12px;padding-top:10px;border-top:1px solid #edf0f4}.card-comparisons>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:3px 8px;margin-top:7px;font-size:12px}.card-comparisons span{color:#6b7684}.card-comparisons b{font-variant-numeric:tabular-nums}.card-comparisons p{font-size:11px;margin:0;color:#8b95a1}.structure-row{flex-wrap:wrap;gap:4px 12px}
