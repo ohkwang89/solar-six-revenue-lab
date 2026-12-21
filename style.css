@@ -23,9 +23,15 @@ th.spot-column,#comparison td:nth-child(3){background:#f1f4f8;color:#344458}th.p
 
 .forecast-values table{min-width:0;table-layout:fixed}.forecast-values caption{text-align:left;font-size:14px;color:#6b7684;padding:0 0 12px}.forecast-values th:first-child{width:18%;text-align:left}.forecast-values tbody th{background:white;color:#4e5968;font-weight:500}.forecast-values td{font-variant-numeric:tabular-nums}.forecast-values td:last-child{background:#f2f7ff;color:#246ac6;font-weight:600}.forecast-values tfoot th,.forecast-values tfoot td{background:#eaf2ff;color:#245b9d;font-weight:700;border-top:2px solid #ccdef7}@media(max-width:600px){.forecast-values th,.forecast-values td{padding:12px 4px;font-size:11px}.forecast-values thead th{white-space:normal}.forecast-values th:first-child{width:16%}}
 
-/* Clearly distinguish the selected transition scenario. */
-#comparison td.scenario-selected{background:#d4e6ff;outline:0;box-shadow:inset 0 0 0 3px #1769e0}
-#comparison td.scenario-selected .scenario-price{border-bottom-color:#aacbf7}
-#comparison td.scenario-selected .scenario-price b,#comparison td.scenario-selected strong{color:#144b94}
-#comparison td.scenario-selected .scenario-label,#comparison td.scenario-selected .scenario-price{color:#42648d}
-#comparison td.scenario-selected .scenario-picked{display:table;margin:10px 0 0 auto;padding:5px 10px;border-radius:7px;background:#1769e0;color:#fff;font-size:13px;font-weight:700}
+/* Neutral current-method column and filled blue transition selection. */
+.scenario-table .scenario-spot,#comparison td.scenario-spot,#comparison td.scenario-spot.scenario-best{background:#f0f2f5;color:#4e5968;box-shadow:none;outline:0}
+#comparison td.scenario-spot strong{color:#333d4b}
+#comparison td.scenario-spot .scenario-badge{background:#e1e5eb;color:#4e5968}
+#comparison td.scenario-selected{background:#c9dfff;outline:0;box-shadow:none}
+#comparison td.scenario-selected .scenario-price{border-bottom-color:#a7c8f5;color:#456993}
+#comparison td.scenario-selected .scenario-price b,#comparison td.scenario-selected strong{color:#1554a5}
+#comparison td.scenario-selected .scenario-label{color:#456993}
+#comparison td.scenario-selected .scenario-picked{display:table;margin:10px 0 0 auto;padding:4px 8px;border-radius:6px;background:#a9ccff;color:#1455ae;font-size:12px;line-height:1.6;font-weight:700}
+.comparison-swatch.best{background:#dbe1e9}
+
+.comparison-swatch.selected{background:#a9ccff}
