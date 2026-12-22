@@ -52,3 +52,7 @@ th.spot-column,#comparison td:nth-child(3){background:#f1f4f8;color:#344458}th.p
 .card-comparison-note{font-size:13px;margin:-4px 0 18px;line-height:1.7;color:#6b7684}.card-comparisons{margin-top:12px;padding-top:10px;border-top:1px solid #edf0f4}.card-comparisons>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:3px 8px;margin-top:7px;font-size:12px}.card-comparisons span{color:#6b7684}.card-comparisons b{font-variant-numeric:tabular-nums}.card-comparisons p{font-size:11px;margin:0;color:#8b95a1}.structure-row{flex-wrap:wrap;gap:4px 12px}
 
 .card-comparisons .card-comparison-basis{margin-top:10px;font-size:11px;color:#8b95a1}
+
+/* Consistent comparison badges across current and fixed scenarios. */
+#comparison td.scenario-spot .scenario-badge{background:#3182f6;color:#fff}
+#comparison td .scenario-badges .scenario-picked{background:#d65a08;color:#fff;font-weight:700}
